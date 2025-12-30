@@ -1,0 +1,12 @@
+Django>=5.0
+djangorestframework
+djangorestframework-simplejwt
+psycopg2-binary
+django-cors-headers
+gunicorn
+uvicorn
+python-dotenv
+django-filter
+drf-spectacular
+icalendar
+
